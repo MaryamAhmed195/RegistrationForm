@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link href="https://cdn.lineicons.com/4.0/lineicons.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <div class="container" id="container">
+      <div class="loginForm">
+        <form>
+          <h1>Login Here</h1>
+          <input type="email" placeholder="Email" />
+          <input type="password" placeholder="Password" />
+          <div class="help">
+            <label class="remember">
+              <input type="checkbox" name="checkbox" />
+              Remember me
+            </label>
+            <a href="#" class="helpData">Forget Password?</a>
+          </div>
+
+          <button>Login</button>
+          <p>or use your account</p>
+          <div class="icons">
+            <a href="https://web.facebook.com"
+              ><i class="lni lni-facebook"></i
+            ></a>
+            <a href="https://www.google.com"><i class="lni lni-google"></i></a>
+            <a href="https://www.linkedin.com/"
+              ><i class="lni lni-linkedin"></i
+            ></a>
+          </div>
+        </form>
+      </div>
+      <div class="registerForm">
+        <form>
+          <h1>Register Here</h1>
+          <input type="text" placeholder="Name" />
+          <input type="email" placeholder="Email" />
+          <input type="password" placeholder="Password" />
+          <button>Register</button>
+          <p>Already have account</p>
+          <div class="icons">
+            <a href="https://web.facebook.com"
+              ><i class="lni lni-facebook"></i
+            ></a>
+            <a href="https://www.google.com"><i class="lni lni-google"></i></a>
+            <a href="https://www.linkedin.com/"
+              ><i class="lni lni-linkedin"></i
+            ></a>
+          </div>
+        </form>
+      </div>
+
+      <div class="overlayContainer">
+        <div class="overlay">
+          <div class="overlayLeft">
+            <h1 class="title">
+              Hello <br />
+              Friends
+            </h1>
+            <p>if you already have an account login here</p>
+            <button class="ghost" id="login">
+              login <i class="lni lni-arrow-left"></i>
+            </button>
+          </div>
+          <div class="overlyaRight">
+            <h1 class="title">Start your <br />Journey now</h1>
+            <p>
+              if you don't have an account yet, join us and start your Journey.
+            </p>
+            <button class="ghost" id="Reg">
+              Registration <i class="lni lni-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
